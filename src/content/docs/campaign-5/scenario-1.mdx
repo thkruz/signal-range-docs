@@ -71,12 +71,12 @@ Both are inclined-orbit GEO birds - they stopped north-south station-keeping and
 
 ### Transponder Plan
 
-| Satellite | Transponder | Uplink Passband (MHz) | Translation (MHz) | Downlink Passband (MHz) | Polarization |
-|-----------|-------------|-----------------------|-------------------|-------------------------|--------------|
-| SENTRY-7 | TP-1 | 5,990 - 6,030 (40 MHz) | -2,225 | 3,765 - 3,805 | H |
-| SENTRY-9 | TP-1 | 6,232 - 6,268 (36 MHz) | -2,225 | 4,007 - 4,043 | H |
+| Satellite | Transponder | Uplink Passband (MHz) | Translation (MHz) | Downlink Passband (MHz) | Uplink Pol | Downlink Pol |
+|-----------|-------------|-----------------------|-------------------|-------------------------|-----|-----|
+| SENTRY-7 | TP-1 | 5,990 - 6,030 (40 MHz) | -2,225 | 3,765 - 3,805 | V | H |
+| SENTRY-9 | TP-1 | 6,232 - 6,268 (36 MHz) | -2,225 | 4,007 - 4,043 | V | H |
 
-Anything uplinked into a TP-1 passband on the right polarization is relayed to the downlink, whoever sent it. TP-1 rejects cross-pol uplinks by roughly 28 dB.
+Anything uplinked into a TP-1 passband on the transponder's uplink polarization is relayed to the downlink (on the downlink polarization), whoever sent it. TP-1 rejects uplinks on the wrong polarization by roughly 28 dB.
 
 ### Frequency Reference (PA-22 receive chain)
 
