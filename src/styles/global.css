@@ -56,6 +56,12 @@
 	color: var(--sl-color-text-invert) !important;
 }
 
+/* Starlight fills primary buttons with the accent text color, which is white here: white text on white */
+.sl-link-button.primary {
+	border-color: var(--sl-color-accent);
+	background-color: var(--sl-color-accent);
+}
+
 /* Links in prose */
 .sl-markdown-content a:not(:where(.not-content *)) {
 	color: var(--sl-color-text-accent);

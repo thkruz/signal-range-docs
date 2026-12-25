@@ -67,7 +67,7 @@ export default defineConfig({
     description: 'Learn how to start communicating with satellites using SignalRange',
     favicon: './favicon.ico',
     logo: {
-      src: './src/assets/logo-white.png',
+      src: './assets/brand/signalrange-lockup-tile.svg',
       replacesTitle: true,
     },
     components: {
